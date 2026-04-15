@@ -24,3 +24,11 @@ This project is a smart finance analyzer that allows users to upload expense dat
 1. Install dependencies
 2. Run:
    python -m streamlit run web.py
+
+## 📸 Screenshots
+
+### 📊 Dashboard
+![Dashboard](screenshots/Dashboard.png)
+
+### 🧠 Insights
+![Insights](screenshots/Graphs.png)
