@@ -28,7 +28,6 @@ This project is a smart finance analyzer that allows users to upload expense dat
 ## 📸 Screenshots
 
 ### 📊 Dashboard
-![Dashboard](screenshots/Dashboard.png)
-
+![Dashboard](screenshots/dashboard.png)
 ### 🧠 Insights
 ![Insights](screenshots/Graphs.png)
